@@ -37,4 +37,4 @@ Power BI · KPI Cards · Slicers · Drill-down Visuals · Data Visualization · 
 The dataset is synthetic and was created for learning purposes.
 
 ## Author
-**Yashwin A. Poojary**
+**Yashwin A Poojary**
