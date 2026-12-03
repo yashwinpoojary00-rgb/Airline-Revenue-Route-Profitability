@@ -31,7 +31,7 @@ A 5-page interactive Power BI dashboard analysing 7,974 flights across 30 routes
 Power BI · KPI Cards · Slicers · Drill-down Visuals · Data Visualization · Dashboard Design
 
 ## Project File
-- `Airline_Revenue_Route_Profitability.pbix` – Power BI report (open with Power BI Desktop, which is free)
+- `Airline Revenue _ Route Profitability.pbix` – Power BI report (open with Power BI Desktop, which is free)
 
 ## Note
 The dataset is synthetic and was created for learning purposes.
